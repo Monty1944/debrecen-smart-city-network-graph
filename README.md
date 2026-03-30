@@ -81,7 +81,7 @@ Because the script uses explicit input and output paths, users may wish to adapt
 
 ```text
 Source code available from: https://github.com/Monty1944/debrecen-smart-city-network-graph
-Archived software available from: https://doi.org/PLACEHOLDER_SOFTWARE_DOI
+Archived software available from: https://doi.org/10.5281/zenodo.19337486
 License: MIT License
 ```
 
