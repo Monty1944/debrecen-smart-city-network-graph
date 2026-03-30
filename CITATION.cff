@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Debrecen Smart City Collaboration Network Graph"
+authors:
+  - family-names: "Csukás"
+    given-names: "Máté Szilárd"
+    orcid: ""
+version: "1.0.0"
+date-released: "2026-03-30"
+license: "MIT"
+abstract: >-
+  Python code to reproduce the Debrecen smart city collaboration network
+  visualisation from an edge-list CSV derived from the Debrecen smart city
+  projects and initiatives dataset (2007–2025).
+keywords:
+  - smart city
+  - Debrecen
+  - network analysis
+  - collaboration network
+  - Python
+repository-code: "https://github.com/Monty1944/debrecen-smart-city-network-graph"
+url: "https://github.com/Monty1944/debrecen-smart-city-network-graph"
